@@ -17,6 +17,7 @@ Microcontroller - **STM32F030F4P6TR**
 
 ## PIR sensor module modification for 3V3 operation
 Pir sensor is built on BIS0001 IC which supports 3v3 operation, but the module has silicon diode to protect it against reversing power supply polarity, and as the it's a silicon diode there is a 0v7 voltage drop on it. It means if you apply 3v3 to the board - the IC will only get 3.3 - 0.7 = 2.6V which is not enough for it's operation, so diode must be removed. But you can leave LDO which causes no voltage drop:
+
 ![Assembled device](https://github.com/FelisLynx/electronics_training_GSM_alarm_HW/blob/master/images/PIR_modification.jpg)
 
 ## Additions to BOM
