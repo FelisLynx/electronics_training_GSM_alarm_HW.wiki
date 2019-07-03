@@ -1,5 +1,5 @@
 ## Disclaimer
-This project was created during electronic training course for my students. This project was not intended to be a finished functional prototype and was intended for educational purpose only.
+This project was created during electronic training course for my students. This project was not intended to be a finished functional prototype and was intended for educational purpose only. Consider it a demoboard to try out a microcontroller and practice with GSM modem and AT commands for people who make their first steps in electronics.
 
 ## Description
 GSM alarm is using PIR sensor to detect motion and send SMS to predefined phone number.
@@ -10,7 +10,10 @@ GSM modem - **SIM800C**
 
 Microcontroller - **STM32F030F4P6TR**
 
-
+## Known issues and warnings
+* There is no protection from rversing battery polarity. If you will revers polarity you will probably damage battary charge controller (IC5)
+* There is no battery protection, so you can discharge it up untill brownout will reset the microcontroller, and it WILL definitely damage the battery
+* There is no fuel gauge or ADC to measure battery state of charge 
 
 ## Firmware
 [GSM alarm firmware](https://github.com/FelisLynx/electronics_training_GSM_alarm_FW)
